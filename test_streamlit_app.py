@@ -1,5 +1,9 @@
 import streamlit as st
 import plotly.express as px
+import pandas as pd
+from datetime import timedelta, datetime
+
+st.set_page_config(page_title="Sales Dashboard", page_icon=":bar_chart:", layout="wide")
 
 st.title("Revenue Dashboard")
 st.write(f"Welcome, {st.user.user_name}!")
